@@ -1,0 +1,39 @@
+﻿{
+  "name": "alfa-midnight-sapphire",
+  "displayName": "Alfa Midnight Sapphire",
+  "description": "A professional dark navy and sapphire VS Code theme by Alfa Yuuki.",
+  "version": "1.0.0",
+  "publisher": "alfayuuki",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "dark",
+    "midnight",
+    "sapphire",
+    "navy",
+    "purple",
+    "alfa"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AlfaYuuki/alfa-midnight-sapphire.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AlfaYuuki/alfa-midnight-sapphire/issues"
+  },
+  "homepage": "https://github.com/AlfaYuuki/alfa-midnight-sapphire",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Alfa Midnight Sapphire",
+        "uiTheme": "vs-dark",
+        "path": "./themes/midnight-sapphire-color-theme.json"
+      }
+    ]
+  }
+}
